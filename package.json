@@ -1,1 +1,48 @@
-﻿{"name": "markdown-studio", "version": "1.0.0", "type": "module", "scripts": { "test": "node --test" }}
+﻿{
+  "name": "markdown-studio",
+  "version": "1.0.0",
+  "description": "Zero-dependency Markdown to HTML engine with AST, table of contents, syntax highlighting, linting and a CLI.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./lint": "./src/lint.js",
+    "./serialize": "./src/serialize.js"
+  },
+  "bin": {
+    "markdown-studio": "./bin/cli.js"
+  },
+  "files": [
+    "src/",
+    "bin/"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "test:coverage": "node --test --experimental-test-coverage",
+    "lint:src": "node --check src/index.js && node --check bin/cli.js",
+    "check": "npm run lint:src && npm test"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "keywords": [
+    "markdown",
+    "markdown-parser",
+    "html",
+    "table-of-contents",
+    "gfm",
+    "lint",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "Dasari Bhavani Shankar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shankar1234566/markdown-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Shankar1234566/markdown-studio/issues"
+  },
+  "homepage": "https://github.com/Shankar1234566/markdown-studio#readme"
+}
